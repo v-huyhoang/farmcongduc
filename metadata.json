@@ -1,0 +1,6 @@
+{
+  "name": "Văn Phòng Tịnh Tâm",
+  "description": "Ứng dụng chánh niệm và tích lũy công đức dành cho nhân viên văn phòng",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
